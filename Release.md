@@ -19,4 +19,10 @@ Push the git tag
 git push --tags
 ```
 
-The draft Release, and the PR then need to be manually published, and accepted for the release to be public.
+This triggers a [release](https://github.com/deploifai/cli-go/actions) Github Action to run. Wait for it to finish, it will create a draft release.
+
+Publish the [Draft Release](https://github.com/deploifai/cli-go/releases) that comes with the tag used.
+
+This triggers a [dispatch release](https://github.com/deploifai/cli-go/actions) Github Action to run. Wait for it to finish, it will create Pull Requests in [homebrew-deploifai](https://github.com/deploifai/homebrew-deploifai/pulls), and [scoop-deploifai](https://github.com/deploifai/scoop-deploifai/pulls).
+
+Approve those pull requests.
